@@ -52,3 +52,4 @@ External runtime dependencies, third-party libraries, or non-Cluster wrappers ar
 
 Cluster Community & Fair-Source License (CCFL v2.0 / Strict-Distribution).  
 Copyright (c) 2026 Mohammad Zaid (zk-mohammad) / Cluster Organization. See [LICENSE](LICENSE) for details.
+
